@@ -1,204 +1,52 @@
-﻿# PartyAccess 2.0
+﻿# Sistema de Gestión de Puntos y Canjes
 
-Aplicación web desarrollada con **Node.js puro** siguiendo la arquitectura **MVC tradicional**.
+## Contexto
+Proyecto académico desarrollado en la asignatura
+**Taller de Ingeniería de Software**.
 
-## 🚀 Características
+El sistema permite gestionar usuarios, acumulación de puntos y canje de productos mediante una aplicación web. Ademas de realizar un control de
+acceso a los clientes que vayan al local mediante lectura de codigo QR y ofrecer una mejor experiencia al usuario mediante un sistema de recomendacion
+basado en usuarios similares y en productos similares.
 
-- ✅ **Node.js puro** - Sin frameworks (sin Express, Nest, etc.)
-- ✅ **Arquitectura MVC** - Separación clara de responsabilidades
-- ✅ **Programación Orientada a Objetos (POO)** - Implementación con clases
-- ✅ **Router manual** - Implementado desde cero
-- ✅ **PostgreSQL** - Base de datos relacional sin ORM
-- ✅ **Frontend vanilla** - HTML, CSS, JavaScript puro
-- ✅ **Bootstrap 5** - Solo para estilos
-- ✅ **Fetch API** - Comunicación cliente-servidor
+## Objetivo del proyecto
+Diseñar e implementar un sistema completo aplicando las principales etapas de un proyecto de software
+desde la planificacion hasta el despliegue y sin pasar por mantenimiento ya que al ser un proyecto academico
+no sera puesto en produccion, usando una metodologia de desarrollo de proyectos definida, que en nuestro caso fue la metodologia iterativa con 4 iteraciones.
+- Iteracion 1: Gestion de puntos de canjeo y gestion de usuarios.
+- Iteracion 2: Gestion de accesos con QR.
+- Iteracion 3: Sistema de recomendacion en base a productos similares con Algolia Recommend.
+- Iteracion 4: Sistema de recomendacion en base a usuarios similares con libreria recommend via npm.
 
-## 📁 Estructura del Proyecto
+## Mi rol en el proyecto
+- Apoyo en la etapa de planificacion del proyecto usando el estandar IEEE 1058.
+- Levantamiento y redacción de documento de analisis de requisitos con estandar IEEE 830 para la iteracion 1, 3 y 4.
+- Diseño de diagramas del sistema (Diagramas de secuencia, de clases y Modelo Entidad-Relacion).
+- Implementación backend en Node.js.
+- Documentación técnica del sistema.
 
-```
-PartyAccess2/
-├── app.js                  # Servidor HTTP principal
-├── package.json
-├── README.md
-├── /config/
-│   ├── database.js         # Configuración de PostgreSQL
-│   └── settings.js         # Configuración general
-├── /controllers/
-│   └── userController.js   # Controlador de usuarios
-├── /models/
-│   └── userModel.js        # Modelo de usuarios
-├── /views/
-│   ├── home.html          # Página principal
-│   ├── login.html          # Página de login
-│   └── dashboard.html      # Dashboard de usuarios
-├── /routes/
-│   └── router.js           # Enrutador manual
-└── /public/
-    ├── /css/
-    │   └── styles.css      # Estilos personalizados
-    ├── /js/
-    │   ├── main.js         # JavaScript principal
-    │   ├── login.js        # Lógica del login
-    │   └── dashboard.js    # Lógica del dashboard
-    └── /img/               # Imágenes estáticas
-```
+> Proyecto desarrollado en equipo. Este repositorio corresponde
+> a la versión final del proyecto y refleja mi aporte técnico.
 
-## 📋 Requisitos Previos
+## Arquitectura
+- Arquitectura MVC
+- Separación de capas (controladores, modelos, vistas, servicios y repositorios)
+- Control de versiones con Git
 
-- Node.js v14 o superior
-- PostgreSQL v12 o superior
+## Tecnologías
+- Node.js
+- JavaScript
+- HTML
+- CSS
+- PostgreSQL
+- Git / GitHub
 
-## 🔧 Configuración de la Base de Datos
+## Aprendizajes
+- Importancia de la coherencia entre requisitos, diseño y código.
+- Trabajo colaborativo con control de versiones.
+- Aplicación de principios básicos de diseño de software, especificamente Alta Cohesion/Bajo Acoplamiento.
+- Aplicacion de principios y programacion orientados a objetos.
 
-1. Crear la base de datos:
-
-```sql
-CREATE DATABASE partyaccess;
-```
-
-2. Ejecutar el script SQL ubicado en `database/create_usuario_table.sql`:
-
-```sql
--- Crear tabla de usuarios
-CREATE TABLE IF NOT EXISTS usuario (
-    usuario_id SERIAL PRIMARY KEY,
-    nombre VARCHAR(100) NOT NULL,
-    email VARCHAR(100) UNIQUE NOT NULL,
-    contrasenia VARCHAR(255) NOT NULL,
-    rol VARCHAR(20) DEFAULT 'USER' CHECK (rol IN ('USER', 'ADMIN')),
-    estado VARCHAR(20) DEFAULT 'ACTIVO' CHECK (estado IN ('ACTIVO', 'INACTIVO')),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-```
-
-3. Configurar las credenciales en archivo `.env` (crear en la raíz del proyecto):
-
-```env
-PORT=3000
-NODE_ENV=development
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=tu_usuario
-DB_PASSWORD=tu_password
-DB_NAME=partyaccess
-DB_SSL=false
-```
-
-## 🚀 Instalación y Ejecución
-
-1. Instalar dependencias:
-
+## Ejecución del proyecto
 ```bash
 npm install
-```
-
-2. Iniciar el servidor:
-
-```bash
-npm start
-```
-
-3. Abrir en el navegador:
-
-```
-http://localhost:3000
-```
-
-## 📡 Rutas de la API
-
-### GET Routes
-- `GET /` - Página principal
-- `GET /login` - Página de login
-- `GET /register` - Página de registro
-- `GET /dashboard` - Dashboard de usuarios
-- `GET /api/users` - Obtener todos los usuarios
-
-### POST Routes
-- `POST /api/login` - Autenticación de usuario
-- `POST /api/register` - Registro de nuevo usuario (con transacciones)
-- `POST /api/users` - Crear nuevo usuario
-
-## 🎯 Ejemplo de Uso
-
-### Registro de Usuario
-
-```javascript
-const response = await fetch('/api/register', {
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({
-        nombre: 'Juan Pérez',
-        email: 'juan@example.com',
-        contrasenia: '123456',
-        rol: 'USER',
-        estado: 'ACTIVO'
-    })
-});
-
-const data = await response.json();
-console.log(data); // { success: true, usuarioId: 1 }
-```
-
-### Login con Fetch API
-
-```javascript
-const response = await fetch('/api/login', {
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({
-        email: 'juan@example.com',
-        password: '123456'
-    })
-});
-
-const data = await response.json();
-console.log(data);
-```
-
-### Obtener Usuarios
-
-```javascript
-const response = await fetch('/api/users');
-const data = await response.json();
-console.log(data.data); // Array de usuarios
-```
-
-## 🏗️ Patrón MVC
-
-### Model (Modelo)
-- Gestiona la lógica de datos
-- Interactúa directamente con PostgreSQL
-- No depende de controladores ni vistas
-
-### View (Vista)
-- Archivos HTML estáticos
-- Usan Fetch API para comunicarse con el backend
-- JavaScript puro para la lógica del cliente
-
-### Controller (Controlador)
-- Maneja la lógica de negocio
-- Procesa peticiones HTTP
-- Conecta modelos con vistas
-
-## 🔒 Seguridad
-
-⚠️ **Nota**: Este proyecto es un esqueleto educativo. Para producción, implementar:
-- Hashing de contraseñas (bcrypt)
-- Validación de datos
-- Protección CSRF
-- Sessions/JWT
-- HTTPS
-- Prepared statements (ya implementado con pg)
-
-## 📝 Licencia
-
-ISC
-
-## 👨‍💻 Autor
-
-Desarrollado como ejemplo de arquitectura MVC pura con Node.js
+npm run dev
