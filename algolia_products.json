@@ -1,0 +1,879 @@
+[
+  {
+    "objectID": "21",
+    "name": "10% descuento en la cuenta",
+    "image": "/img/img_productos/10%-descuento-en-la-cuenta.jpg",
+    "price": 900,
+    "url": "/rewards/discount-10",
+    "category": "Promoción",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "descuento",
+      "cuenta",
+      "restoran"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "22",
+    "name": "20% descuento en botella",
+    "image": "/img/img_productos/20%-descuento-en-botella.jpg",
+    "price": 2400,
+    "url": "/rewards/discount-20",
+    "category": "Promoción",
+    "brand": "Disco Aurora",
+    "tags": [
+      "descuento",
+      "botella",
+      "barra"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "19",
+    "name": "Acceso VIP pista",
+    "image": "/img/img_productos/Acceso-VIP-pista.jpg",
+    "price": 3200,
+    "url": "/rewards/vip-access",
+    "category": "VIP",
+    "brand": "Disco Aurora",
+    "tags": [
+      "vip",
+      "pista",
+      "acceso"
+    ],
+    "activo": true,
+    "stock": 60
+  },
+  {
+    "objectID": "49",
+    "name": "Affogato",
+    "image": "/img/img_productos/Affogato.jpg",
+    "price": 1200,
+    "url": "/rewards/affogato",
+    "category": "Café",
+    "brand": "Coffee Spot",
+    "tags": [
+      "cafe",
+      "helado",
+      "postre"
+    ],
+    "activo": true,
+    "stock": 110
+  },
+  {
+    "objectID": "32",
+    "name": "Agua de pepino",
+    "image": "/img/img_productos/agua-de-pepino.jpg",
+    "price": 800,
+    "url": "/rewards/agua-pepino",
+    "category": "Mocktail",
+    "brand": "Juice Corner",
+    "tags": [
+      "pepino",
+      "hierbas",
+      "refrescante"
+    ],
+    "activo": true,
+    "stock": 220
+  },
+  {
+    "objectID": "41",
+    "name": "Arepa reina pepiada",
+    "image": "/img/img_productos/arepa-pepiada.jpg",
+    "price": 1700,
+    "url": "/rewards/arepa-reina",
+    "category": "Comida",
+    "brand": "Street Eats",
+    "tags": [
+      "arepa",
+      "pollo",
+      "palta"
+    ],
+    "activo": true,
+    "stock": 100
+  },
+  {
+    "objectID": "39",
+    "name": "Bao de cerdo",
+    "image": "/img/img_productos/baos-de-cerdo.jpg",
+    "price": 1800,
+    "url": "/rewards/bao-cerdo",
+    "category": "Comida",
+    "brand": "Street Eats",
+    "tags": [
+      "bao",
+      "oriental",
+      "cerdo"
+    ],
+    "activo": true,
+    "stock": 110
+  },
+  {
+    "objectID": "14",
+    "name": "Brownie + bola de helado",
+    "image": "/img/img_productos/browni-helado.jpg",
+    "price": 1200,
+    "url": "/rewards/brownie",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "postre",
+      "chocolate",
+      "helado"
+    ],
+    "activo": true,
+    "stock": 110
+  },
+  {
+    "objectID": "15",
+    "name": "Café americano",
+    "image": "/img/img_productos/cafe-america.jpg",
+    "price": 600,
+    "url": "/rewards/coffee",
+    "category": "Comida",
+    "brand": "Coffee Spot",
+    "tags": [
+      "cafe",
+      "americano",
+      "caliente"
+    ],
+    "activo": true,
+    "stock": 300
+  },
+  {
+    "objectID": "1",
+    "name": "Café gratis",
+    "image": "/img/img_productos/cafe-gratis.jpg",
+    "price": 800,
+    "url": null,
+    "category": "Bebidas",
+    "brand": "Coffee Spot",
+    "tags": [
+      "cafe",
+      "gratis"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "50",
+    "name": "Capuccino grande",
+    "image": "/img/img_productos/capuccino.jpg",
+    "price": 1000,
+    "url": "/rewards/capu-grande",
+    "category": "Café",
+    "brand": "Coffee Spot",
+    "tags": [
+      "cafe",
+      "leche",
+      "espuma"
+    ],
+    "activo": true,
+    "stock": 150
+  },
+  {
+    "objectID": "4",
+    "name": "Cerveza artesanal 2x1",
+    "image": "/img/img_productos/Cerveza-artesanal.jpg",
+    "price": 1200,
+    "url": "/rewards/beer-2x1",
+    "category": "Bebidas",
+    "brand": "Bar Central",
+    "tags": [
+      "cerveza",
+      "2x1",
+      "happy-hour"
+    ],
+    "activo": true,
+    "stock": 200
+  },
+  {
+    "objectID": "47",
+    "name": "Cheesecake maracuya",
+    "image": "/img/img_productos/cheescake-maracuya.jpg",
+    "price": 1400,
+    "url": "/rewards/cheescake-maracuya",
+    "category": "Postre",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "postre",
+      "maracuya",
+      "queso"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "16",
+    "name": "Combo burger + bebida",
+    "image": "/img/img_productos/burger-bebida.jpg",
+    "price": 2600,
+    "url": "/rewards/combo-burger",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "combo",
+      "hamburguesa",
+      "bebida"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "54",
+    "name": "Cover + consumición",
+    "image": "/img/img_productos/Cover-+-consumición.jpg",
+    "price": 1800,
+    "url": "/rewards/cover-consumo",
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "cover",
+      "consumo",
+      "noche"
+    ],
+    "activo": true,
+    "stock": 140
+  },
+  {
+    "objectID": "17",
+    "name": "Cover sin fila",
+    "image": "/img/img_productos/Cover-sin-fila.jpg",
+    "price": 1800,
+    "url": "/rewards/cover-fast",
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "cover",
+      "entrada",
+      "fastlane"
+    ],
+    "activo": true,
+    "stock": 200
+  },
+  {
+    "objectID": "48",
+    "name": "Creme brulee",
+    "image": "/img/img_productos/Creme-brúlee.jpg",
+    "price": 1500,
+    "url": "/rewards/creme-brulee",
+    "category": "Postre",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "postre",
+      "vainilla",
+      "caramelo"
+    ],
+    "activo": true,
+    "stock": 80
+  },
+  {
+    "objectID": "38",
+    "name": "Croquetas de jamón (6u)",
+    "image": "/img/img_productos/croquetas-de-jamon.jpg",
+    "price": 1700,
+    "url": "/rewards/croquetas-jamon",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "tapas",
+      "croquetas",
+      "jamon"
+    ],
+    "activo": true,
+    "stock": 100
+  },
+  {
+    "objectID": "23",
+    "name": "Cupón $5.000 consumo",
+    "image": "/img/img_productos/Cupon-5000-consumo.jpg",
+    "price": 5000,
+    "url": "/rewards/coupon-5000",
+    "category": "Promoción",
+    "brand": "Bar Central",
+    "tags": [
+      "cupon",
+      "consumo",
+      "saldo"
+    ],
+    "activo": true,
+    "stock": 300
+  },
+  {
+    "objectID": "31",
+    "name": "Dark & Stormy",
+    "image": "/img/img_productos/Dark-&-Stormy.jpg",
+    "price": 1650,
+    "url": "/rewards/dark-stormy",
+    "category": "Coctel",
+    "brand": "Disco Aurora",
+    "tags": [
+      "ron",
+      "ginger-beer",
+      "limon"
+    ],
+    "activo": true,
+    "stock": 100
+  },
+  {
+    "objectID": "2",
+    "name": "Descuento $2.000",
+    "image": "/img/img_productos/descuento-2000.jpg",
+    "price": 2000,
+    "url": null,
+    "category": "Promoción",
+    "brand": "Bar Central",
+    "tags": [
+      "descuento",
+      "promo"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "53",
+    "name": "Descuento 25% en cuenta",
+    "image": "/img/img_productos/Descuento-25%-en-cuenta.jpg",
+    "price": 1700,
+    "url": "/rewards/desc-25",
+    "category": "Promoción",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "descuento",
+      "cuenta",
+      "cocina"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "24",
+    "name": "Entrada anticipada (antes 23:00)",
+    "image": "/img/img_productos/Entrada-anticipada_antes-2300.jpg",
+    "price": 700,
+    "url": "/rewards/early-entry",
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "entrada",
+      "early",
+      "antes-23"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "3",
+    "name": "Entrada VIP",
+    "image": "/img/img_productos/Entrada-VIP.jpg",
+    "price": 5000,
+    "url": null,
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "vip",
+      "entrada"
+    ],
+    "activo": true,
+    "stock": null
+  },
+  {
+    "objectID": "20",
+    "name": "Estacionamiento noche completa",
+    "image": "/img/img_productos/Estacionamiento-noche-completa.jpg",
+    "price": 1000,
+    "url": "/rewards/parking",
+    "category": "Entrada",
+    "brand": "Parking Club",
+    "tags": [
+      "estacionamiento",
+      "noche",
+      "auto"
+    ],
+    "activo": true,
+    "stock": 80
+  },
+  {
+    "objectID": "40",
+    "name": "Falafel con hummus",
+    "image": "/img/img_productos/falafel-con-humus.jpg",
+    "price": 1500,
+    "url": "/rewards/falafel-hummus",
+    "category": "Comida",
+    "brand": "Street Eats",
+    "tags": [
+      "falafel",
+      "veg",
+      "medio-oriente"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "30",
+    "name": "French 75",
+    "image": "/img/img_productos/french-75.jpg",
+    "price": 2000,
+    "url": "/rewards/french-75",
+    "category": "Coctel",
+    "brand": "Disco Aurora",
+    "tags": [
+      "gin",
+      "espumante",
+      "limon"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "5",
+    "name": "Gin Tonic clásico",
+    "image": "/img/img_productos/gin-tonic.jpg",
+    "price": 1500,
+    "url": "/rewards/gin-tonic",
+    "category": "Bebidas",
+    "brand": "Disco Aurora",
+    "tags": [
+      "gin",
+      "tonica",
+      "clasico"
+    ],
+    "activo": true,
+    "stock": 150
+  },
+  {
+    "objectID": "44",
+    "name": "Gnocchi al pesto",
+    "image": "/img/img_productos/gnocchi-pesto.jpg",
+    "price": 1900,
+    "url": "/rewards/gnocchi-pesto",
+    "category": "Comida",
+    "brand": "La Fornería",
+    "tags": [
+      "pasta",
+      "gnocchi",
+      "pesto"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "9",
+    "name": "Hamburguesa clásica",
+    "image": "/img/img_productos/Hamburguesa-clasica.jpg",
+    "price": 2200,
+    "url": "/rewards/burger",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "hamburguesa",
+      "carne",
+      "papas"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "43",
+    "name": "Lasaña bolonesa",
+    "image": "/img/img_productos/lasagna.jpg",
+    "price": 2000,
+    "url": "/rewards/lasagna-bolo",
+    "category": "Comida",
+    "brand": "La Fornería",
+    "tags": [
+      "pasta",
+      "lasana",
+      "bolonesa"
+    ],
+    "activo": true,
+    "stock": 80
+  },
+  {
+    "objectID": "33",
+    "name": "Limonada frutilla",
+    "image": "/img/img_productos/limonada-frutilla.jpg",
+    "price": 900,
+    "url": "/rewards/limonada-frutilla",
+    "category": "Mocktail",
+    "brand": "Juice Corner",
+    "tags": [
+      "limonada",
+      "frutilla",
+      "dulce"
+    ],
+    "activo": true,
+    "stock": 210
+  },
+  {
+    "objectID": "18",
+    "name": "Mesa reservada (2 pax)",
+    "image": "/img/img_productos/mesa-reservada.jpg",
+    "price": 3800,
+    "url": "/rewards/mesa-2",
+    "category": "VIP",
+    "brand": "Disco Aurora",
+    "tags": [
+      "mesa",
+      "reservado",
+      "pareja"
+    ],
+    "activo": true,
+    "stock": 40
+  },
+  {
+    "objectID": "6",
+    "name": "Mojito refrescante",
+    "image": "/img/img_productos/mojito.jpg",
+    "price": 1500,
+    "url": "/rewards/mojito",
+    "category": "Bebidas",
+    "brand": "Bar Central",
+    "tags": [
+      "ron",
+      "menta",
+      "limon"
+    ],
+    "activo": true,
+    "stock": 180
+  },
+  {
+    "objectID": "12",
+    "name": "Nachos con guacamole",
+    "image": "/img/img_productos/nachos-guacamole.jpg",
+    "price": 1500,
+    "url": "/rewards/nachos",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "nachos",
+      "guacamole",
+      "snack"
+    ],
+    "activo": true,
+    "stock": 130
+  },
+  {
+    "objectID": "26",
+    "name": "Pale Ale artesanal",
+    "image": "/img/img_productos/pale-ale.jpg",
+    "price": 1250,
+    "url": "/rewards/pale-ale",
+    "category": "Bebidas",
+    "brand": "Tap House",
+    "tags": [
+      "cerveza",
+      "pale-ale",
+      "lupulo"
+    ],
+    "activo": true,
+    "stock": 160
+  },
+  {
+    "objectID": "10",
+    "name": "Papas fritas con cheddar",
+    "image": "/img/img_productos/papas-con-chedar.jpg",
+    "price": 1100,
+    "url": "/rewards/fries-cheddar",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "papas",
+      "cheddar",
+      "snack"
+    ],
+    "activo": true,
+    "stock": 140
+  },
+  {
+    "objectID": "51",
+    "name": "Pase pista ladies night",
+    "image": "/img/img_productos/Pase-pista-Ladies-Night.jpg",
+    "price": 1000,
+    "url": "/rewards/pase-ladies",
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "entrada",
+      "promo",
+      "pista"
+    ],
+    "activo": true,
+    "stock": 180
+  },
+  {
+    "objectID": "25",
+    "name": "Pinta Stout",
+    "image": "/img/img_productos/pinta-stout.jpg",
+    "price": 1300,
+    "url": "/rewards/pinta-stout",
+    "category": "Bebidas",
+    "brand": "Tap House",
+    "tags": [
+      "cerveza",
+      "stout",
+      "tostada"
+    ],
+    "activo": true,
+    "stock": 140
+  },
+  {
+    "objectID": "11",
+    "name": "Pizza individual pepperoni",
+    "image": "/img/img_productos/pizza-personal-peperoni.jpg",
+    "price": 2000,
+    "url": "/rewards/pizza-pepperoni",
+    "category": "Comida",
+    "brand": "La Fornería",
+    "tags": [
+      "pizza",
+      "pepperoni",
+      "horno"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "42",
+    "name": "Pizza prosciutto rucula",
+    "image": "/img/img_productos/pizza-rucula-prosciutto.jpg",
+    "price": 2100,
+    "url": "/rewards/pizza-prosciutto",
+    "category": "Comida",
+    "brand": "La Fornería",
+    "tags": [
+      "pizza",
+      "prosciutto",
+      "rucula"
+    ],
+    "activo": true,
+    "stock": 70
+  },
+  {
+    "objectID": "55",
+    "name": "Pulsera area fumadores",
+    "image": "/img/img_productos/pulsera-fumadores.jpg",
+    "price": 600,
+    "url": "/rewards/pulsera-fumadores",
+    "category": "Entrada",
+    "brand": "Disco Aurora",
+    "tags": [
+      "pulsera",
+      "fumadores",
+      "acceso"
+    ],
+    "activo": true,
+    "stock": 300
+  },
+  {
+    "objectID": "13",
+    "name": "Roll de sushi (8 piezas)",
+    "image": "/img/img_productos/roll-sushi.jpg",
+    "price": 1800,
+    "url": "/rewards/sushi-roll",
+    "category": "Comida",
+    "brand": "Sushi Bar",
+    "tags": [
+      "sushi",
+      "roll",
+      "soja"
+    ],
+    "activo": true,
+    "stock": 100
+  },
+  {
+    "objectID": "45",
+    "name": "Roll Philadelphia (8u)",
+    "image": "/img/img_productos/rollo-filadelfia.jpg",
+    "price": 1800,
+    "url": "/rewards/roll-philadelphia",
+    "category": "Comida",
+    "brand": "Sushi Bar",
+    "tags": [
+      "sushi",
+      "queso",
+      "salmon"
+    ],
+    "activo": true,
+    "stock": 100
+  },
+  {
+    "objectID": "36",
+    "name": "Sándwich ave palta",
+    "image": "/img/img_productos/ave-palta.jpg",
+    "price": 1600,
+    "url": "/rewards/sandwich-ave-palta",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "sandwich",
+      "pollo",
+      "palta"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "35",
+    "name": "Shot de limoncello",
+    "image": "/img/img_productos/limonchello.jpg",
+    "price": 1000,
+    "url": "/rewards/shot-limoncello",
+    "category": "Shots",
+    "brand": "Bar Central",
+    "tags": [
+      "limoncello",
+      "italiano",
+      "citrus"
+    ],
+    "activo": true,
+    "stock": 150
+  },
+  {
+    "objectID": "34",
+    "name": "Shot de sambuca",
+    "image": "/img/img_productos/sambuca.jpg",
+    "price": 1100,
+    "url": "/rewards/shot-sambuca",
+    "category": "Shots",
+    "brand": "Bar Central",
+    "tags": [
+      "sambuca",
+      "anis",
+      "shot"
+    ],
+    "activo": true,
+    "stock": 140
+  },
+  {
+    "objectID": "8",
+    "name": "Shots 3x2",
+    "image": "/img/img_productos/shots-3x2.jpg",
+    "price": 1300,
+    "url": "/rewards/shots-3x2",
+    "category": "Bebidas",
+    "brand": "Bar Central",
+    "tags": [
+      "shots",
+      "promo",
+      "3x2"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "27",
+    "name": "Sidra de manzana",
+    "image": "/img/img_productos/cidra-de-manzada.jpg",
+    "price": 1100,
+    "url": "/rewards/sidra-manzana",
+    "category": "Bebidas",
+    "brand": "Cider Club",
+    "tags": [
+      "sidra",
+      "manzana",
+      "frutal"
+    ],
+    "activo": true,
+    "stock": 150
+  },
+  {
+    "objectID": "28",
+    "name": "Tom Collins",
+    "image": "/img/img_productos/tom-collins.jpg",
+    "price": 1700,
+    "url": "/rewards/tom-collins",
+    "category": "Coctel",
+    "brand": "Bar Central",
+    "tags": [
+      "gin",
+      "limon",
+      "soda"
+    ],
+    "activo": true,
+    "stock": 120
+  },
+  {
+    "objectID": "37",
+    "name": "Tortilla española",
+    "image": "/img/img_productos/tortilla-espanola.jpg",
+    "price": 1500,
+    "url": "/rewards/tortilla-espanola",
+    "category": "Comida",
+    "brand": "Kitchen Lab",
+    "tags": [
+      "tapas",
+      "huevo",
+      "papas"
+    ],
+    "activo": true,
+    "stock": 90
+  },
+  {
+    "objectID": "52",
+    "name": "Upgrade barra premium",
+    "image": "/img/img_productos/Upgrade-barra-premium.jpg",
+    "price": 2400,
+    "url": "/rewards/upgrade-barra",
+    "category": "VIP",
+    "brand": "Disco Aurora",
+    "tags": [
+      "vip",
+      "barra",
+      "premium"
+    ],
+    "activo": true,
+    "stock": 50
+  },
+  {
+    "objectID": "7",
+    "name": "Vodka + jugos (mesa)",
+    "image": "/img/img_productos/vodka-con-jugo.jpg",
+    "price": 5000,
+    "url": "/rewards/vodka-jugos",
+    "category": "Bebidas",
+    "brand": "Disco Aurora",
+    "tags": [
+      "vodka",
+      "botella",
+      "mesa"
+    ],
+    "activo": true,
+    "stock": 40
+  },
+  {
+    "objectID": "29",
+    "name": "Whisky Sour",
+    "image": "/img/img_productos/wisky-sour.jpg",
+    "price": 1900,
+    "url": "/rewards/whisky-sour",
+    "category": "Coctel",
+    "brand": "Bar Central",
+    "tags": [
+      "whisky",
+      "limon",
+      "bitters"
+    ],
+    "activo": true,
+    "stock": 110
+  },
+  {
+    "objectID": "46",
+    "name": "Yakimeshi mixto",
+    "image": "/img/img_productos/Yakimeshi.jpg",
+    "price": 1600,
+    "url": "/rewards/yakimeshi",
+    "category": "Comida",
+    "brand": "Sushi Bar",
+    "tags": [
+      "arroz",
+      "salteado",
+      "mixto"
+    ],
+    "activo": true,
+    "stock": 110
+  }
+]
